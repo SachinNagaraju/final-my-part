@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/loan_agastya
+    username: postgres
+    password: "Agastya@18"
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+
+logging:
+  level:
+    org.springframework.security: INFO
+
+app:
+  admin:
+    email: admin@test.com
+    password: Passw0rd!
